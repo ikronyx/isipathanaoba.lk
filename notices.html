@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Isipathana College OBA</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="" name="keywords">
+  <meta content="" name="description">
+
+  <!-- Favicon -->
+  <link href="img/iclogo_sm_old_.png" rel="icon">
+
+  <!-- Google adsense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9239282219266862"
+    crossorigin="anonymous"></script>
+
+
+  <!-- Google Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Icon Font Stylesheet -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Libraries Stylesheet -->
+  <link href="lib/animate/animate.min.css" rel="stylesheet">
+  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+  <!-- Customized Bootstrap Stylesheet -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Template Stylesheet -->
+  <link href="css/style.css" rel="stylesheet">
+
+  <script src="components/navbar.js" type="text/javascript" defer></script>
+  <script src="components/footer.js" type="text/javascript" defer></script>
+  <style>
+    .link-list-container {
+      max-width: 600px;
+      /* Set the max width for the container */
+      margin: 20px auto;
+      /* Center the container */
+      text-align: center;
+      /* Center the text */
+    }
+
+    .link-list {
+      list-style-type: none;
+      /* Remove bullets */
+      padding: 0;
+      /* Remove padding */
+    }
+
+    .link-list li {
+      margin: 15px 0;
+      padding: 40px;
+      border: 1px solid rgb(8, 168, 8);
+    }
+
+    .link-list a {
+      text-decoration: none;
+      /* Remove underline from links */
+      color: #0daf51;
+      /* Link color */
+      font-size: 18px;
+      /* Font size for links */
+      position: relative;
+      /* Position for pseudo-element */
+    }
+
+    .link-list a:hover {
+      color: #076e55;
+      /* Change color on hover */
+    }
+
+    .link-list a::after {
+      content: '';
+      /* Create a pseudo-element */
+      display: block;
+      /* Display it as a block */
+      width: 100%;
+      /* Full width */
+      height: 2px;
+      /* Thickness of the line */
+      background: #015313;
+      /* Line color */
+      transform: scaleX(0);
+      /* Start with no width */
+      transition: transform 0.3s ease;
+      /* Smooth transition */
+      margin-top: 5px;
+      /* Space between text and line */
+    }
+
+    .link-list a:hover::after {
+      transform: scaleX(1);
+      /* Expand the line on hover */
+    }
+
+    .thumb-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+
+    .sgm-thumb {
+      width: 200px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #ddd;
+      padding: 4px;
+      background: #fff;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .sgm-thumb:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Overlay */
+    .thumb-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 6px 8px;
+      background: rgba(0, 0, 0, 0.6);
+      /* slightly darker for readability */
+      color: #fff;
+      font-size: 12px;
+      text-align: center;
+      border-radius: 0 0 8px 8px;
+      opacity: 1;
+      /* ALWAYS visible */
+    }
+
+    /* Show overlay on hover */
+    /* .thumb-wrapper:hover .thumb-overlay {
+      opacity: 1;
+    } */
+  </style>
+</head>
+
+<body>
+  <!-- Spinner Start -->
+  <div id="spinner"
+    class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+  </div>
+  <!-- Spinner End -->
+
+
+  <!-- Topbar Start -->
+  <div class="container-fluid bg-dark text-light px-0 py-2">
+    <div class="row gx-0 d-none d-lg-flex">
+      <div class="col-lg-7 px-5 text-start">
+        <div class="h-100 d-inline-flex align-items-center">
+          <span class="far fa-envelope me-2"></span>
+          <span>info@isipathanaoba.lk</span>
+        </div>
+      </div>
+      <div class="col-lg-5 px-5 text-end">
+        <div class="h-100 d-inline-flex align-items-center mx-n2">
+          <span>Follow Us:</span>
+          <social-component></social-component>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Topbar End -->
+
+
+  <!-- Navbar Start -->
+  <navbar-component></navbar-component>
+  <!-- Navbar End -->
+
+
+  <!-- Page Header Start -->
+  <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container text-center py-5">
+      <h1 class="display-3 text-white mb-4 animated slideInDown">News & Events</h1>
+      <nav aria-label="breadcrumb animated slideInDown">
+        <ol class="breadcrumb justify-content-center mb-0">
+          <li class="breadcrumb-item"><a href="#">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">SGM Notices</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+  <!-- Page Header End -->
+
+
+
+  <div class="container-xxl py-5 d-flex justify-content-center">
+    <div class="container">
+      <h4 style="margin: 2em 0 0.5em 0; text-align: center;">SGM Notices</h4>
+      <h5 style="text-align: center;">Notice of SGM - 2025/2026</h5>
+
+      <div class="container-xxl py-3 d-flex justify-content-center">
+        <div class="row g-4 justify-content-center">
+          <div class="col-auto text-center">
+            <div class="thumb-wrapper">
+              <a href="assets/SGM%20Notice%202026-Sinhala.pdf" target="_blank">
+                <img src="img/notices/notice-3.jpg" class="sgm-thumb" alt="SGM Notice 1">
+                <div class="thumb-overlay">SGM Notice Sinhala</div>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-auto text-center">
+            <div class="thumb-wrapper">
+              <a href="assets/SGM%20Notice%202026%20-%20English.pdf" target="_blank">
+                <img src="img/notices/notice-3-eng.jpg" class="sgm-thumb" alt="SGM Notice 2">
+                <div class="thumb-overlay">SGM Notice English</div>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-auto text-center">
+            <div class="thumb-wrapper">
+              <a href="assets/SGM%20Notice%20with%20Agenda%20-%202026.pdf" target="_blank">
+                <img src="img/notices/notice-3-agenda.jpg" class="sgm-thumb" alt="SGM Notice 2">
+                <div class="thumb-overlay">SGM Notice Agenda</div>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-auto text-center">
+            <div class="thumb-wrapper">
+              <a href="assets/Nomination%20Form%20-%202026.pdf" target="_blank">
+                <img src="img/notices/nomination.jpg" class="sgm-thumb" alt="SGM Notice 2">
+                <div class="thumb-overlay">SGM Notice Nomination Form</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <!-- Membership End -->
+
+
+      <!-- Footer Start -->
+      <footer-component></footer-component>
+      <!-- Footer End -->
+
+
+      <!-- Copyright Start -->
+      <div class="container-fluid copyright py-4">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">2022
+              &copy; <a class="border-bottom" href="#">Isipathana OBA</a>, All Right Reserved.
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+              Designed By <a class="border-bottom" href="javascript: void(0)">GP</a> Distributed By <a
+                href="https://www.facebook.com/ikronyx">iKronyx</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Copyright End -->
+
+
+      <!-- Back to Top -->
+      <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i
+          class="bi bi-arrow-up"></i></a>
+
+
+      <!-- JavaScript Libraries -->
+      <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="lib/wow/wow.min.js"></script>
+      <script src="lib/easing/easing.min.js"></script>
+      <script src="lib/waypoints/waypoints.min.js"></script>
+      <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+      <script src="lib/counterup/counterup.min.js"></script>
+      <script src="lib/parallax/parallax.min.js"></script>
+      <script src="lib/isotope/isotope.pkgd.min.js"></script>
+      <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+      <!-- Template Javascript -->
+      <script src="js/main.js"></script>
+</body>
+
+</html>

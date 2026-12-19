@@ -1,0 +1,1828 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Education Development | Isipathana College OBA</title>
+
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/iclogo_sm.png" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Fonts -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Libraries -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Main Template -->
+    <link href="css/style.css" rel="stylesheet" />
+
+    <!-- Components -->
+    <script src="components/navbar.js" type="text/javascript" defer></script>
+    <script src="components/footer.js" type="text/javascript" defer></script>
+
+    <!-- Education Page Styles -->
+    <style>
+      /* ==========================================================
+           PAGE
+        ========================================================== */
+
+      .education-page {
+        background: #f8faf8;
+        padding: 30px 0 90px;
+      }
+
+      .education-section-heading {
+        max-width: 760px;
+        margin: 0 auto 45px;
+        text-align: center;
+      }
+
+      .education-section-heading .section-label {
+        display: inline-block;
+        padding: 7px 15px;
+        margin-bottom: 14px;
+
+        border-radius: 30px;
+
+        background: rgba(13, 175, 81, 0.1);
+        color: #0a8b42;
+
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+
+      .education-section-heading h2 {
+        margin-bottom: 15px;
+        font-size: 34px;
+        font-weight: 600;
+      }
+
+      .education-section-heading p {
+        margin: 0;
+        color: #737373;
+        font-size: 16px;
+        line-height: 1.8;
+      }
+
+      /* ==========================================================
+           COMMITTEE
+        ========================================================== */
+
+      .committee-section {
+        margin-bottom: 80px;
+      }
+
+      .committee-card {
+        height: 100%;
+        min-height: 115px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        padding: 25px 20px;
+
+        text-align: center;
+
+        background: #fff;
+
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        border-top: 3px solid #0daf51;
+        border-radius: 12px;
+
+        box-shadow: 0 7px 24px rgba(0, 0, 0, 0.055);
+
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .committee-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.11);
+      }
+
+      .committee-card h5 {
+        margin: 0;
+        color: #343434;
+        font-size: 17px;
+        font-weight: 600;
+        line-height: 1.5;
+      }
+
+      .committee-card small {
+        display: block;
+
+        margin-top: 7px;
+
+        color: #0a8b42;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      /* ==========================================================
+           ACTIVITIES HEADING
+        ========================================================== */
+
+      .activities-heading {
+        position: relative;
+        margin: 100px 0 50px;
+        text-align: center;
+      }
+
+      .activities-heading::before {
+        content: "";
+
+        display: block;
+
+        width: 50px;
+        height: 3px;
+
+        margin: 0 auto 20px;
+
+        border-radius: 5px;
+        background: #0daf51;
+      }
+
+      .activities-heading h2 {
+        margin-bottom: 12px;
+        font-size: 34px;
+      }
+
+      .activities-heading p {
+        max-width: 650px;
+        margin: auto;
+
+        color: #777;
+        line-height: 1.8;
+      }
+
+      /* ==========================================================
+           ACTIVITY CARD
+        ========================================================== */
+
+      .education-activity {
+        max-width: 1100px;
+
+        margin: 0 auto 55px;
+        padding: 30px;
+
+        background: #fff;
+
+        border: 1px solid rgba(0, 0, 0, 0.055);
+        border-radius: 18px;
+
+        box-shadow:
+          0 5px 18px rgba(0, 0, 0, 0.035),
+          0 18px 45px rgba(0, 0, 0, 0.035);
+      }
+
+      .education-activity-header {
+        max-width: 900px;
+        margin-bottom: 25px;
+      }
+
+      .activity-label {
+        display: inline-block;
+
+        margin-bottom: 10px;
+        padding: 6px 12px;
+
+        background: rgba(13, 175, 81, 0.09);
+        color: #0a8b42;
+
+        border-radius: 30px;
+
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.7px;
+        text-transform: uppercase;
+      }
+
+      .education-activity-header h3 {
+        margin-bottom: 12px;
+
+        color: #333;
+        font-size: 25px;
+        font-weight: 600;
+        line-height: 1.35;
+      }
+
+      .education-activity-header p {
+        margin: 0;
+
+        color: #696969;
+
+        font-size: 15.5px;
+        line-height: 1.8;
+
+        text-align: left;
+      }
+
+      /* ==========================================================
+           IMAGE GALLERY
+        ========================================================== */
+
+      .education-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 12px;
+
+        width: 100%;
+      }
+
+      /* 1 image */
+
+      .education-gallery.gallery-1 {
+        grid-template-columns: 1fr;
+      }
+
+      .education-gallery.gallery-1 .gallery-item {
+        height: 500px;
+      }
+
+      /* 3 images */
+
+      .education-gallery.gallery-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      /* Large galleries */
+
+      .education-gallery.gallery-many {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      /* ==========================================================
+           GALLERY ITEM
+        ========================================================== */
+
+      .gallery-item {
+        position: relative;
+
+        display: block;
+
+        width: 100%;
+        height: 300px;
+
+        overflow: hidden;
+
+        border-radius: 11px;
+
+        background: #eaeaea;
+
+        cursor: zoom-in;
+      }
+
+      .gallery-item img {
+        display: block;
+
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+
+        transition:
+          transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1),
+          filter 0.4s ease;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.055);
+      }
+
+      /* ==========================================================
+           IMAGE OVERLAY
+        ========================================================== */
+
+      .gallery-overlay {
+        position: absolute;
+        inset: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: rgba(0, 55, 30, 0.28);
+
+        opacity: 0;
+
+        transition: opacity 0.3s ease;
+      }
+
+      .gallery-item:hover .gallery-overlay {
+        opacity: 1;
+      }
+
+      .gallery-zoom {
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background: rgba(255, 255, 255, 0.95);
+        color: #0a8b42;
+
+        font-size: 20px;
+
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+
+        transform: scale(0.8);
+
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-item:hover .gallery-zoom {
+        transform: scale(1);
+      }
+
+      /* ==========================================================
+           PDF FEATURE
+        ========================================================== */
+
+      .education-download {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 20px;
+
+        margin: 25px 0;
+
+        padding: 20px 22px;
+
+        background: #f5faf7;
+
+        border: 1px solid rgba(13, 175, 81, 0.15);
+        border-radius: 12px;
+      }
+
+      .education-download-info {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .education-download-icon {
+        width: 46px;
+        height: 46px;
+
+        flex-shrink: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background: #0daf51;
+        color: #fff;
+
+        font-size: 19px;
+      }
+
+      .education-download-info strong {
+        display: block;
+        color: #333;
+      }
+
+      .education-download-info span {
+        color: #777;
+        font-size: 13px;
+      }
+
+      .education-download-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+
+        padding: 10px 18px;
+
+        white-space: nowrap;
+
+        background: #0daf51;
+        color: #fff !important;
+
+        border-radius: 8px;
+
+        font-size: 13px;
+        font-weight: 600;
+
+        text-decoration: none;
+
+        transition:
+          background 0.3s ease,
+          transform 0.3s ease;
+      }
+
+      .education-download-btn:hover {
+        background: #087d3b;
+        transform: translateY(-2px);
+      }
+
+      /* ==========================================================
+           MOBILE
+        ========================================================== */
+
+      @media (max-width: 991px) {
+        .education-gallery.gallery-3 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .gallery-item {
+          height: 270px;
+        }
+
+        .education-gallery.gallery-1 .gallery-item {
+          height: 430px;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .education-page {
+          padding: 15px 0 50px;
+        }
+
+        .education-section-heading h2,
+        .activities-heading h2 {
+          font-size: 27px;
+        }
+
+        .committee-section {
+          margin-bottom: 55px;
+        }
+
+        .education-activity {
+          padding: 17px;
+          margin-bottom: 30px;
+          border-radius: 14px;
+        }
+
+        .education-activity-header {
+          margin-bottom: 18px;
+        }
+
+        .education-activity-header h3 {
+          font-size: 20px;
+        }
+
+        .education-activity-header p {
+          font-size: 14.5px;
+          line-height: 1.7;
+        }
+
+        .education-gallery,
+        .education-gallery.gallery-3,
+        .education-gallery.gallery-many {
+          grid-template-columns: 1fr;
+        }
+
+        .gallery-item,
+        .education-gallery.gallery-1 .gallery-item {
+          height: 250px;
+        }
+
+        /*
+             * Mobile devices have no hover.
+             * Keep enlargement icon visible.
+             */
+        .gallery-overlay {
+          inset: auto 10px 10px auto;
+
+          width: 42px;
+          height: 42px;
+
+          background: transparent;
+
+          opacity: 1;
+        }
+
+        .gallery-zoom {
+          width: 42px;
+          height: 42px;
+
+          font-size: 17px;
+
+          transform: none;
+        }
+
+        .education-download {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .education-download-btn {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .activities-heading {
+          margin: 70px 0 35px;
+        }
+      }
+
+      @media (max-width: 400px) {
+        .gallery-item,
+        .education-gallery.gallery-1 .gallery-item {
+          height: 220px;
+        }
+
+        .education-activity {
+          padding: 13px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Spinner Start -->
+    <div
+      id="spinner"
+      class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center"
+    >
+      <div
+        class="spinner-border text-primary"
+        role="status"
+        style="width: 3rem; height: 3rem"
+      ></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark text-light px-0 py-2">
+      <div class="row gx-0 d-none d-lg-flex">
+        <div class="col-lg-7 px-5 text-start">
+          <div class="h-100 d-inline-flex align-items-center">
+            <span class="far fa-envelope me-2"></span>
+            <span>info@isipathanaoba.lk</span>
+          </div>
+        </div>
+
+        <div class="col-lg-5 px-5 text-end">
+          <div class="h-100 d-inline-flex align-items-center mx-n2">
+            <span>Follow Us:</span>
+            <social-component></social-component>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar -->
+    <navbar-component></navbar-component>
+
+    <!-- Page Header Start -->
+    <div
+      class="container-fluid page-header py-5 mb-5 wow fadeIn"
+      data-wow-delay="0.1s"
+    >
+      <div class="container text-center py-5">
+        <h1 class="display-3 text-white mb-4 animated slideInDown">
+          Education Development
+        </h1>
+
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item">
+              <a href="#">Home</a>
+            </li>
+
+            <li class="breadcrumb-item">
+              <a href="#">Service Areas</a>
+            </li>
+
+            <li class="breadcrumb-item active" aria-current="page">
+              Education Development
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <!-- Page Header End -->
+
+    <main class="education-page">
+      <div class="container">
+        <!-- =====================================================
+                 STEERING COMMITTEE
+            ====================================================== -->
+
+        <section class="committee-section">
+          <div
+            class="education-section-heading wow fadeInDown"
+            data-wow-delay="0.1s"
+          >
+            <span class="section-label">Leadership</span>
+
+            <h2>Education Steering Committee</h2>
+
+            <p>
+              The Education Steering Committee provides strategic guidance and
+              leadership for educational initiatives undertaken by the
+              Isipathana College OBA.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Dr. Chithraka Wickramaracchi</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Dr. Jagath Alwis</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Prof. Rahula Attalage</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Dr. Sanath P. Akmeemana</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Ravi Liyanage</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Sumith Jayasekara</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Nihal Dissanayaka</h5>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 COORDINATION COMMITTEE
+            ====================================================== -->
+
+        <section class="committee-section">
+          <div
+            class="education-section-heading wow fadeInDown"
+            data-wow-delay="0.1s"
+          >
+            <span class="section-label">Coordination</span>
+
+            <h2>Education Coordination Committee</h2>
+
+            <p>
+              The Coordination Committee oversees the planning, execution and
+              monitoring of education-related programmes and activities.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Roshan Gunaratne</h5>
+                <small>Vice President – Education</small>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>M.T.M. Faizer</h5>
+                <small>Secretary – Education</small>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Dr. Chithraka Wickramaarachchi</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Chaminda Meegoda</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Dr. Prasad Perera</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Sanjeewa Wickramasinghe</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Dr. Sanjeewa Dharmawardane</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Maneesha Senaviratne</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Pasindu Pahalamedage</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Fayal Sherifdeen</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Dimuthu Welagedara</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Upul Kariyawasam</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Sampath Kularathne</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Kaushal Amuhengoda</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Roshan Maddumage</h5>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="committee-card">
+                <h5>Mr. Amara Prasanna Kulashingha</h5>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 EDUCATION ACTIVITIES
+            ====================================================== -->
+
+        <div class="activities-heading wow fadeInDown">
+          <h2>Education Development Activities</h2>
+
+          <p>
+            Programmes, initiatives and activities conducted to support the
+            academic and personal development of Isipathana College students.
+          </p>
+        </div>
+
+        <!-- =====================================================
+                 NEW YEAR CARD
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Education Initiative </span>
+
+            <h3>New Year Card (2024)</h3>
+
+            <p>
+              Handed over a beautiful New Year card to the teachers.
+              (05.02.2024)
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-3">
+            <a
+              href="img/education/pro21.jpg"
+              data-lightbox="new-year-card"
+              data-title="New Year Card (2024)"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro21.jpg"
+                alt="New Year Card 2024"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro22.jpg"
+              data-lightbox="new-year-card"
+              data-title="New Year Card (2024)"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro22.jpg"
+                alt="New Year Card 2024"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro23.jpg"
+              data-lightbox="new-year-card"
+              data-title="New Year Card (2024)"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro23.jpg"
+                alt="New Year Card 2024"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 TEACHER DISCUSSION
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Academic Development </span>
+
+            <h3>Discussion with Teachers</h3>
+
+            <p>
+              Held a discussion with the teachers of the 2023 O/L students
+              regarding their educational development.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-1">
+            <a
+              href="img/education/pro17.jpg"
+              data-lightbox="teacher-discussion"
+              data-title="Discussion with Teachers"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro17.jpg"
+                alt="Discussion with Teachers"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 NIGHT CAMP
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Student Development </span>
+
+            <h3>Night Camp Series for the 2023 O/L Students</h3>
+
+            <p>
+              Conducted a Night Camp Series for the 2023 O/L students, beginning
+              with the Maths Night Camp, followed by Science and Sinhala Night
+              Camps. The camps were conducted in Sinhala, Tamil, and English by
+              prominent tutors. Additionally, provided dinner, breakfast, and a
+              snack for every student who participated, with financial
+              contributions from the OBA.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-many">
+            <a
+              href="img/education/pro16.jpg"
+              data-lightbox="night-camp"
+              data-title="Night Camp Series"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro16.jpg"
+                alt="Night Camp Series"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro16_2.jpg"
+              data-lightbox="night-camp"
+              data-title="Night Camp Series"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro16_2.jpg"
+                alt="Night Camp Series"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro16_3.jpg"
+              data-lightbox="night-camp"
+              data-title="Night Camp Series"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro16_3.jpg"
+                alt="Night Camp Series"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro16_4.jpg"
+              data-lightbox="night-camp"
+              data-title="Night Camp Series"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro16_4.jpg"
+                alt="Night Camp Series"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 BIG DEBATE 2024
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Co-Curricular Development </span>
+
+            <h3>Thurstan-Isipathana Big Debate (2024)</h3>
+
+            <p>
+              Participated in the Thurstan-Isipathana Big Debate, held
+              concurrently with the Thurstan-Isipathana Big Match. Provided
+              financial support for securing a coach for the English Medium
+              Debate team. The debate took place at Thurstan College premises on
+              3rd April 2024 with Isipathana College winning the English Medium
+              Debate and Thurstan College winning the Sinhala Debate.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-3">
+            <a
+              href="img/education/pro15 (1).jpg"
+              data-lightbox="big-debate-2024"
+              data-title="Thurstan-Isipathana Big Debate (2024)"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro15 (1).jpg"
+                alt="Thurstan Isipathana Big Debate"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro15 (2).jpg"
+              data-lightbox="big-debate-2024"
+              data-title="Thurstan-Isipathana Big Debate (2024)"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro15 (2).jpg"
+                alt="Thurstan Isipathana Big Debate"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro15 (3).jpg"
+              data-lightbox="big-debate-2024"
+              data-title="Thurstan-Isipathana Big Debate (2024)"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro15 (3).jpg"
+                alt="Thurstan Isipathana Big Debate"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 CAREER GUIDANCE
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Career Guidance </span>
+
+            <h3>Career Guidance Program for After-O/L Students</h3>
+
+            <p>
+              Organized a Career Guidance Program for After-O/L students to
+              assist them in selecting an appropriate stream for their Advanced
+              Level studies. Mrs. Damitha from the UGC conducted a session on
+              choosing the right stream. The auditorium facilities were provided
+              free of charge by our prominent Old Boy Dr. Jagath De Alwis
+              (Chairman - ICBT Campus).
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-many">
+            <a
+              href="img/education/pro14.jpg"
+              data-lightbox="career-guidance"
+              data-title="Career Guidance Program"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro14.jpg"
+                alt="Career Guidance Program"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro14_2.jpg"
+              data-lightbox="career-guidance"
+              data-title="Career Guidance Program"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro14_2.jpg"
+                alt="Career Guidance Program"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro14_3.jpg"
+              data-lightbox="career-guidance"
+              data-title="Career Guidance Program"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro14_3.jpg"
+                alt="Career Guidance Program"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro14_4.jpg"
+              data-lightbox="career-guidance"
+              data-title="Career Guidance Program"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro14_4.jpg"
+                alt="Career Guidance Program"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 TAMIL MEDIUM SEMINARS
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Academic Support </span>
+
+            <h3>Seminar Series for Tamil Medium Students</h3>
+
+            <p>
+              Financially sponsored a seminar series for Tamil medium O/L
+              students which was organized by Assistant Principal Tamil Medium -
+              Mrs. P. Satheeswaran in April.
+            </p>
+          </div>
+
+          <div class="education-gallery">
+            <a
+              href="img/education/pro13.jpg"
+              data-lightbox="tamil-seminars"
+              data-title="Seminar Series for Tamil Medium Students"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro13.jpg"
+                alt="Tamil Medium Seminar"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro13_2.jpg"
+              data-lightbox="tamil-seminars"
+              data-title="Seminar Series for Tamil Medium Students"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro13_2.jpg"
+                alt="Tamil Medium Seminar"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 A/L TEACHER DISCUSSION
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Academic Development </span>
+
+            <h3>A Special Discussion with Teachers</h3>
+
+            <p>
+              Held a special discussion with A/L teachers on July 2nd to improve
+              A/L results of students.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-1">
+            <a
+              href="img/education/pro12.jpg"
+              data-lightbox="al-teacher-discussion"
+              data-title="A Special Discussion with Teachers"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro12.jpg"
+                alt="A/L Teacher Discussion"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 ISIWARA WARUNA
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Educational Publication </span>
+
+            <h3>Isiwara Waruna - Grade 01 (ඉසිවර වරුණ)</h3>
+
+            <p>
+              Grade one book which the Education Committee developed and
+              distributed among all the Grade 01 students. This includes Schools
+              History, Houses, Sports &amp; The logo.
+            </p>
+          </div>
+
+          <div class="education-download">
+            <div class="education-download-info">
+              <div class="education-download-icon">
+                <i class="far fa-file-pdf"></i>
+              </div>
+
+              <div>
+                <strong>Isiwara Waruna - Grade 01</strong>
+                <span>PDF Publication</span>
+              </div>
+            </div>
+
+            <a
+              href="assets/Isiwara Waruna_Grade 01.pdf"
+              download="Isiwara Waruna - Grade 01.pdf"
+              class="education-download-btn"
+            >
+              <i class="fas fa-download"></i>
+              Download PDF
+            </a>
+          </div>
+
+          <div class="education-gallery gallery-3">
+            <a
+              href="img/education/iw1.jpg"
+              data-lightbox="isiwara-waruna"
+              data-title="Isiwara Waruna - Grade 01"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/iw1.jpg"
+                alt="Isiwara Waruna"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/iw2.jpg"
+              data-lightbox="isiwara-waruna"
+              data-title="Isiwara Waruna - Grade 01"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/iw2.jpg"
+                alt="Isiwara Waruna"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/iw3.jpg"
+              data-lightbox="isiwara-waruna"
+              data-title="Isiwara Waruna - Grade 01"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/iw3.jpg"
+                alt="Isiwara Waruna"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 GRADE ONE
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Student Welcome </span>
+
+            <h3>Welcoming the New Students of Grade One</h3>
+
+            <p>
+              New students to Grade One were welcomed by Principal Mr. Oshara
+              Panditharathne together with teachers of the junior section.
+            </p>
+          </div>
+
+          <div class="education-gallery">
+            <a
+              href="img/education/Picture1.jpg"
+              data-lightbox="grade-one"
+              data-title="Welcoming the New Students of Grade One"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/Picture1.jpg"
+                alt="Grade One Welcome"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/Picture2.jpg"
+              data-lightbox="grade-one"
+              data-title="Welcoming the New Students of Grade One"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/Picture2.jpg"
+                alt="Grade One Welcome"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 BIG DEBATE
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Co-Curricular Development </span>
+
+            <h3>Big Debate</h3>
+
+            <p>
+              The 49th annual Big Debate between Isipathana College and Thurstan
+              College was held on 2nd March at Isipathana College Colombo 05.
+              The English debate team of Isipathana College won the English
+              debate while Thurstan College won the Sinhala debate.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-1">
+            <a
+              href="img/education/pro2.jpg"
+              data-lightbox="big-debate"
+              data-title="Big Debate"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro2.jpg"
+                alt="Big Debate"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 LEELANANDA MEMORIAL DEBATE
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Co-Curricular Development </span>
+
+            <h3>Leelananda Memorial Debate</h3>
+
+            <p>
+              The annual debating competition between Isipathana College and
+              Anula Vidyalaya was organized by Isipathana College and held on
+              27th of April at Isipathana College Colombo 05. The Isipathana
+              College debaters won the English debate while Anula College won
+              the Sinhala debate.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-1">
+            <a
+              href="img/education/pro3.jpg"
+              data-lightbox="leelananda-debate"
+              data-title="Leelananda Memorial Debate"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro3.jpg"
+                alt="Leelananda Memorial Debate"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 TEACHERS / CHILDRENS DAY
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Appreciation </span>
+
+            <h3>World’s Teachers’ Day and Children’s Day Celebrations</h3>
+
+            <p>
+              To praise our beloved teaching staff, a valuable gift was
+              presented to each member as a token of appreciation and a tea
+              party was organized at the college premises. As a gift, a notebook
+              was distributed among all the students of the college celebrating
+              World Children’s Day.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-1">
+            <a
+              href="img/education/pro4_2.jpg"
+              data-lightbox="teachers-day"
+              data-title="World’s Teachers’ Day and Children’s Day Celebrations"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro4_2.jpg"
+                alt="Teachers Day and Children's Day"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 MOTIVATIONAL TRAINING
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Student Development </span>
+
+            <h3>Motivational Training Programs</h3>
+
+            <p>
+              Arranged motivational training programmes for students to support
+              their personal and academic development.
+            </p>
+          </div>
+
+          <div class="education-gallery">
+            <a
+              href="img/education/pro5.jpg"
+              data-lightbox="motivational-programs"
+              data-title="Grade 10 Motivational Training Program"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro5.jpg"
+                alt="Grade 10 Motivational Training Program"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+
+            <a
+              href="img/education/pro6.jpg"
+              data-lightbox="motivational-programs"
+              data-title="Grade 6–8 Motivational Training Program"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro6.jpg"
+                alt="Grade 6 to 8 Motivational Training Program"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="mt-4">
+            <p class="mb-3" style="line-height: 1.8">
+              <strong>Grade 10:</strong>
+              Arranged a motivational training program for the Grade 10 students
+              on 16th June 2023. This was conducted by Mr. Kusal Rathnapala,
+              Motivational Speaker and a Professional Trainer.
+            </p>
+
+            <p class="mb-0" style="line-height: 1.8">
+              <strong>Grades 6–8:</strong>
+              Arranged a motivational training program for the Grade 6 – 8
+              students and their parents on 10th November 2023. This was
+              conducted by Mr. Ajith Jayawardena, Lecturer, Motivational Speaker
+              and a Professional Trainer.
+            </p>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 GRADE 5 SEMINARS
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Academic Support </span>
+
+            <h3>Grade 5 Seminars</h3>
+
+            <p>
+              Two seminars were arranged for Sinhala &amp; Tamil medium Grade 5
+              students.
+            </p>
+          </div>
+
+          <div class="education-gallery gallery-1">
+            <a
+              href="img/education/pro7.jpg"
+              data-lightbox="grade-five-seminars"
+              data-title="Grade 5 Seminars"
+              class="gallery-item"
+            >
+              <img
+                src="img/education/pro7.jpg"
+                alt="Grade 5 Seminars"
+                loading="lazy"
+              />
+
+              <div class="gallery-overlay">
+                <div class="gallery-zoom">
+                  <i class="bi bi-arrows-fullscreen"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- =====================================================
+                 GRADE 11 SEMINARS
+            ====================================================== -->
+
+        <section class="education-activity wow fadeInUp">
+          <div class="education-activity-header">
+            <span class="activity-label"> Academic Support </span>
+
+            <h3>Grade 11 Seminars</h3>
+
+            <p>
+              Series of seminars were arranged focusing on O/L students in the
+              following subjects.
+            </p>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-lg col-md-4 col-6">
+              <div class="committee-card">
+                <h5>Sinhala</h5>
+              </div>
+            </div>
+
+            <div class="col-lg col-md-4 col-6">
+              <div class="committee-card">
+                <h5>Accounts</h5>
+              </div>
+            </div>
+
+            <div class="col-lg col-md-4 col-6">
+              <div class="committee-card">
+                <h5>History</h5>
+              </div>
+            </div>
+
+            <div class="col-lg col-md-6 col-6">
+              <div class="committee-card">
+                <h5>Science</h5>
+              </div>
+            </div>
+
+            <div class="col-lg col-md-6 col-12">
+              <div class="committee-card">
+                <h5>Mathematics</h5>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer-component></footer-component>
+
+    <!-- Copyright -->
+    <div class="container-fluid copyright py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+            2022 &copy;
+            <a class="border-bottom" href="#">Isipathana OBA</a>, All Right
+            Reserved.
+          </div>
+
+          <div class="col-md-6 text-center text-md-end">
+            Designed By & Distributed By
+            <a href="https://www.ikronyx.com/">iKronyx</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top -->
+    <a
+      href="#"
+      class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"
+    >
+      <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript Libraries -->
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/parallax/parallax.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+
+    <!-- Lightbox -->
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template -->
+    <script src="js/main.js"></script>
+
+    <!-- Lightbox Configuration -->
+    <script>
+      if (typeof lightbox !== "undefined") {
+        lightbox.option({
+          resizeDuration: 250,
+          wrapAround: true,
+          fadeDuration: 250,
+          imageFadeDuration: 250,
+          alwaysShowNavOnTouchDevices: true,
+        });
+      }
+    </script>
+  </body>
+</html>
